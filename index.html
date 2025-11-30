@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beratung für Albaner | Arbeit Schule Familie</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 id="site-title">Beratung für Albaner</h1>
+      <nav class="lang-switch">
+        <button data-lang="sq" aria-label="Shqip">SQ</button>
+        <button data-lang="de" aria-label="Deutsch" class="active">DE</button>
+        <button data-lang="en" aria-label="English">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero">
+      <h2 data-i18n="hero_title">Willkommen</h2>
+      <p data-i18n="hero_text">Wir bieten Beratung für Arbeit, Schule sowie Familie und Kinder — speziell für Albaner.</p>
+    </section>
+
+    <section id="services">
+      <h3 data-i18n="services_title">Unsere Services</h3>
+
+      <div class="service" id="service-work">
+        <h4 data-i18n="work_title">Arbeit</h4>
+        <p data-i18n="work_text">Unterstützung bei Jobsuche, Bewerbungen, Arbeitsrecht und Integration in den Arbeitsmarkt.</p>
+      </div>
+
+      <div class="service" id="service-school">
+        <h4 data-i18n="school_title">Schule</h4>
+        <p data-i18n="school_text">Beratung zu Schulwahl, Nachhilfe, Anerkennung von Zeugnissen und Bildungswegen.</p>
+      </div>
+
+      <div class="service" id="service-family">
+        <h4 data-i18n="family_title">Familie & Kinder</h4>
+        <p data-i18n="family_text">Unterstützung bei Familienfragen, Kinderbetreuung, Behördenkontakt und Integration.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h3 data-i18n="about_title">Über uns</h3>
+      <p data-i18n="about_text">Wir sind ein Team, das albanischsprachige Menschen in Deutschland unterstützt. Unsere Beratung ist vertraulich und praxisorientiert.</p>
+    </section>
+
+    <section id="contact">
+      <h3 data-i18n="contact_title">Kontakt</h3>
+      <form id="contact-form">
+        <label for="name" data-i18n="label_name">Name</label>
+        <input id="name" name="name" required />
+
+        <label for="email" data-i18n="label_email">E‑Mail</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="message" data-i18n="label_message">Nachricht</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit" data-i18n="send_button">Senden</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small data-i18n="footer_text">© 2025 Beratung für Albaner</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
